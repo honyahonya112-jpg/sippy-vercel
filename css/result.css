@@ -1,0 +1,9 @@
+﻿#result .price-pill { display: block; width: 190px; margin: 14px auto; padding: 9px 0; border-radius: 40px; background: #e8c299; border: 1px solid #dcb184; font: 700 1.7rem Lora, Georgia, serif; color: #4a2310; }
+#result .actions { display: flex; justify-content: center; gap: 12px; margin: 6px 0 16px; }
+#result .actions button { flex: 1; height: 66px; display: flex; align-items: center; justify-content: center; gap: 10px; padding: 0 10px; border-radius: 40px; font: 500 1.05rem Lora, Georgia, serif; white-space: nowrap; cursor: pointer; }
+#result #tryBtn { background: #f5b7a6; border: 1px solid #e9a291; color: #5a2312; }
+#result #findBtn { background: #d9c096; border: 1px solid #c9ad80; color: #4d4216; }
+#result .actions svg { width: 30px; height: 30px; flex: none; }
+#result .rule { display: flex; align-items: center; gap: 12px; margin: 14px 0 6px; }
+#result .rule::before, #result .rule::after { content: ""; flex: 1; height: 2px; background: #8a552f; }
+

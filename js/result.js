@@ -1,0 +1,2 @@
+﻿document.getElementById("tryBtn").innerHTML = '<svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12a8 8 0 1 1-3-6.2M17 2v4h-4"/></svg>TRY AGAIN';
+document.getElementById("findBtn").innerHTML = '<svg viewBox="0 0 24 24" width="30" height="30" fill="currentColor" fill-rule="evenodd"><path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8zm0 4.500a3.500 3.500 0 1 1 0 7 3.500 3.500 0 0 1 0-7z"/></svg>FIND IT &rarr;';

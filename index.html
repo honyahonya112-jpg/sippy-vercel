@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIPPY</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,700;1,400&family=Nunito+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+<style id="hide-cup">.info p img, .info p svg { display: none !important; }</style></head>
+<body>
+
+  <!-- MENU -->
+  <main id="menu" class="panel">
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <header class="brand"></header>
+
+    <div class="columns">
+      <section class="column">
+        <h2>
+  <svg xmlns="http://www.w3.org/2000/svg"
+       viewBox="0 0 256 256"
+       width="36" height="36"
+       fill="none"
+       stroke="currentColor"
+       stroke-width="10"
+       stroke-linecap="round"
+       stroke-linejoin="round">
+    <path d="M80 56V24 M120 56V24 M160 56V24"/>
+    <path d="M32 88H208V136A88 88 0 0 1 32 136Z"/>
+    <path d="M208 96A40 40 0 0 1 208 176"/>
+    <path d="M80 224H176"/>
+  </svg>
+  Hot Drinks
+</h2>
+        <div class="list" id="hotList"></div>
+      </section>
+      <section class="column">
+        <h2>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+       width="25" height="25" fill="none"
+       stroke="currentColor" stroke-width="2"
+       stroke-linecap="round" stroke-linejoin="round">
+    <path d="m10 20-1.25-2.5L6 18"/>
+    <path d="M10 4 8.75 6.5 6 6"/>
+    <path d="m14 20 1.25-2.5L18 18"/>
+    <path d="m14 4 1.25 2.5L18 6"/>
+    <path d="m17 21-3-6h-4"/>
+    <path d="m17 3-3 6 1.5 3"/>
+    <path d="M2 12h6.5L10 9"/>
+    <path d="m20 10-1.5 2 1.5 2"/>
+    <path d="M22 12h-6.5L14 15"/>
+    <path d="m4 10 1.5 2L4 14"/>
+    <path d="m7 21 3-6-1.5-3"/>
+    <path d="m7 3 3 6h4"/>
+  </svg>
+  Cold Drinks
+</h2>
+        <div class="list" id="coldList"></div>
+      </section>
+    </div>
+
+    <div class="bottom">
+      <span class="line left"></span>
+      <button class="btn-main" id="surpriseBtn">✦&ensp;SURPRISE ME&ensp;✦</button>
+      <span class="line right"></span>
+    </div>
+  </main>
+
+  <!-- SPIN WHEEL -->
+  <main id="spin" class="panel narrow" hidden>
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <button class="back" id="backBtn">← Menu</button>
+    <header class="brand"></header>
+
+    <h2 class="title">Feeling Lucky?</h2>
+    <p class="sub">Let SIPPY pick your next favorite drink!</p>
+
+    <div class="wheel-box">
+      <div class="pointer"><span>✦</span></div>
+      <div class="wheel" id="wheel"></div>
+      <h3 class="rule">
+  <img src="images/coffee.png" class="coffee-icon" alt=""> Ingredients:
+</h3>
+    </div>
+
+    <button class="btn-main big" id="spinBtn">✦&ensp;SPIN NOW</button>
+    <p class="sub">A little surprise is waiting for you. ♡</p>
+    <div class="divider">✧</div>
+  </main>
+
+  <!-- RESULT -->
+  <main id="result" class="panel narrow" hidden>
+    <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+    <div id="confetti"></div>
+    <header class="brand"></header>
+
+    <p class="match">✦&ensp;YOUR DRINK MATCH&ensp;✦</p>
+    <img class="result-img" id="rImg" alt="">
+    <h2 class="title" id="rName"></h2>
+    <p class="sub" id="rLine"></p>
+
+    <h3 class="rule">Ingredients</h3>
+    <p id="rIng"></p>
+    <h3 class="rule">Taste</h3>
+    <p id="rTaste"></p>
+    <div class="price-pill" id="rPrice"></div>
+
+    <div class="actions">
+      <button class="btn-try" id="tryBtn">↻&ensp;TRY AGAIN</button>
+      <button class="btn-find" id="findBtn">📍 FIND IT →</button>
+    </div>
+    <p class="sub">A little happiness in every sip. ♡</p>
+    <div class="divider">✧</div>
+  </main>
+
+  <script src="js/drinks.js"></script>
+  <script src="js/app.js"></script>
+<link rel="stylesheet" href="css/result.css">
+<script src="js/result.js"></script>
+<script src="js/zoom.js"></script>
+<script src="js/language.js"></script>
+<link rel="stylesheet" href="css/mobile.css">
+</body>
+</html>
+
+
+
+

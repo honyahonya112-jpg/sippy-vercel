@@ -1,0 +1,50 @@
+﻿@media (max-width: 800px) {
+  html, body { overflow-x: hidden; }
+  body { padding: 8px; }
+  .panel { padding: 12px 14px 16px; }
+  .corner { width: 44px; height: 44px; }
+  .brand h1 { font-size: 2.8rem; }
+  .brand h1 svg { width: 40px; }
+  .brand p { font-size: 1rem; }
+  .divider::before, .divider::after { width: 60px; }
+
+  #menu { height: auto; min-height: 0; }
+  .columns { grid-template-columns: 1fr; gap: 44px; margin-top: 34px; }
+  .column { height: 70vh; height: 70dvh; padding: 34px 8px 6px; }
+  .column h2 { font-size: 1.1rem; padding: 7px 26px; }
+  .list { padding-right: 6px; }
+  .card { grid-template-columns: 38% 1fr; min-height: 150px; margin-bottom: 12px; }
+  .info { padding: 8px 10px; gap: 5px; }
+  .info h3 { font-size: 1.05rem; }
+  .tags span { font-size: .72rem; padding: 2px 8px; }
+  .info p { font-size: .8rem; }
+  .price { font-size: 1.15rem; }
+  .heart { width: 30px; height: 30px; font-size: 1.1rem; top: 6px; right: 6px; }
+  .bottom { justify-content: center; padding-top: 16px; }
+  .line { display: none; }
+  .btn-main { padding: 12px 30px; font-size: 1.05rem; }
+
+  .narrow { min-height: 0; padding: 20px 16px; }
+  .back { left: 40px; top: 14px; }
+  .title { font-size: 1.7rem; }
+  .wheel-box { width: min(86%, 340px); margin: 30px auto 24px; }
+  .wheel { border-width: 10px; }
+  .hub svg { width: 34px; height: 34px; }
+  #spinBtn { width: 62%; }
+  #spinBtn::before, #spinBtn::after { width: 34px !important; height: 34px !important; top: -16px !important; }
+  #spinBtn::before { left: -40px !important; }
+  #spinBtn::after { right: -40px !important; }
+
+  .result-img { height: min(60vw, 300px); }
+  #result .price-pill { width: 160px; font-size: 1.4rem; }
+  #result .actions button { height: 56px; font-size: .9rem; gap: 6px; }
+  #result .actions svg { width: 24px; height: 24px; }
+  #zoom img { height: auto; max-height: 75vh; }
+}
+
+@media (max-width: 380px) {
+  .brand h1 { font-size: 2.3rem; }
+  .card { grid-template-columns: 40% 1fr; }
+  .info h3 { font-size: .95rem; }
+  #result .actions button { font-size: .8rem; padding: 0 4px; }
+}
